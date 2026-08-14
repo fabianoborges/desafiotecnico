@@ -1,6 +1,6 @@
 # 🚀 Desafio Estágio PHP - Laravel (Transações Financeiras)
 
-Este projeto foi desenvolvido como parte de um desafio técnico. Trata-se de um sistema web (CRUD) para gerenciamento de transações financeiras, contemplando autenticação de usuários, validação de formulários, upload de arquivos e exclusão lógica de registros no banco de dados.
+Este projeto foi desenvolvido como parte de um desafio técnico para uma vaga de estágio em PHP com Laravel. Trata-se de um sistema web (CRUD) para gerenciamento de transações financeiras, contemplando autenticação de usuários, validação de formulários, upload de arquivos e exclusão lógica de registros no banco de dados.
 
 ## 📋 Funcionalidades Atendidas
 
@@ -26,7 +26,7 @@ Siga o passo a passo abaixo para clonar e rodar o projeto em sua máquina.
 
 ### Pré-requisitos
 Certifique-se de ter instalado em sua máquina:
-* PHP (e um servidor local como XAMPP/Laragon)
+* PHP (e um servidor local como XAMPP ou Laragon)
 * Composer
 * Node.js e NPM
 * MySQL
@@ -35,49 +35,67 @@ Certifique-se de ter instalado em sua máquina:
 ```bash
 git clone [https://github.com/fabianoborges/desafiotecnico.git](https://github.com/fabianoborges/desafiotecnico.git)
 cd desafiotecnico
+```
 
-Passo 2: Instalar as dependências do PHP e do Node
-
+### Passo 2: Instalar as dependências do PHP e do Node
+```bash
 composer install
 npm install
 npm run build
+```
 
-Passo 3: Configurar o ambiente (.env)
-
+### Passo 3: Configurar o ambiente (.env)
 Faça uma cópia do arquivo de ambiente de exemplo:
+```bash
 cp .env.example .env
+```
 
-Abra o arquivo .env e configure a conexão com o seu banco de dados MySQL local. (Exemplo padrão XAMPP):
+Abra o arquivo `.env` e configure a conexão com o seu banco de dados MySQL local. (Exemplo padrão XAMPP):
+```env
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=transacoes_financeiras
 DB_USERNAME=root
 DB_PASSWORD=
+```
 
 Gere a chave de segurança da aplicação:
+```bash
 php artisan key:generate
+```
 
-Passo 4: Criar o banco de dados e popular as tabelas
-Certifique-se de criar um banco de dados chamado transacoes_financeiras no seu MySQL (via phpMyAdmin ou terminal). Em seguida, rode as migrações e o seeder para criar as tabelas e o usuário padrão:
+### Passo 4: Criar o banco de dados e popular as tabelas
+Certifique-se de criar um banco de dados chamado `transacoes_financeiras` no seu MySQL (via phpMyAdmin ou terminal). Em seguida, rode as migrações e o seeder para criar as tabelas e o usuário padrão:
+```bash
 php artisan migrate --seed
+```
 
-Passo 5: Criar o link simbólico para os uploads
+### Passo 5: Criar o link simbólico para os uploads
 Como o sistema permite o upload de comprovantes em PDF/Imagens, é necessário criar o atalho para a pasta pública:
+```bash
 php artisan storage:link
+```
 
-Passo 6: Iniciar o servidor
+### Passo 6: Iniciar o servidor
 Ligue o servidor embutido do Laravel:
+```bash
 php artisan serve
+```
 
-Acesse no seu navegador: http://localhost:8000
+Acesse no seu navegador: `http://localhost:8000`
 
-🔐 Acesso ao Sistema (Usuário de Teste)
+---
+
+## 🔐 Acesso ao Sistema (Usuário de Teste)
+
 Para testar o sistema, utilize as credenciais abaixo (geradas automaticamente pelo DatabaseSeeder):
 
-E-mail: estagio@teste.com
+* **E-mail:** `estagio@teste.com`
+* **Senha:** `senha123`
 
-Senha: senha123
+---
 
-🎥 Demonstração em Vídeo
-[Clique aqui para assistir ao vídeo de demonstração do sistema funcionando] (https://youtu.be/TbTi0euBIHI)
+## 🎥 Demonstração em Vídeo
+
+[Clique aqui para assistir ao vídeo de demonstração do sistema funcionando](https://youtu.be/TbTi0euBIHI)
