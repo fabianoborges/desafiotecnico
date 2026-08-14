@@ -1,6 +1,6 @@
-# 🚀 Desafio Estágio PHP - Laravel (Transações Financeiras)
+# 🚀 Desafio Téncico PHP - Laravel (Transações Financeiras)
 
-Este projeto foi desenvolvido como parte de um desafio técnico para uma vaga de estágio em PHP com Laravel. Trata-se de um sistema web (CRUD) para gerenciamento de transações financeiras, contemplando autenticação de usuários, validação de formulários, upload de arquivos e exclusão lógica de registros no banco de dados.
+Este projeto foi desenvolvido como parte de um desafio técnico. Trata-se de um sistema web (CRUD) para gerenciamento de transações financeiras, contemplando autenticação de usuários, validação de formulários, upload de arquivos e exclusão lógica de registros no banco de dados.
 
 ## 📋 Funcionalidades Atendidas
 
